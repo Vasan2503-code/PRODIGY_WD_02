@@ -1,0 +1,94 @@
+       body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: radial-gradient(circle, #ddd, #999);
+            font-family: Arial, sans-serif;
+        }
+
+        .stopwatch-container {
+            text-align: center;
+        }
+
+        .stopwatch {
+            position: relative;
+            width: 300px;
+            height: 300px;
+            border: 8px solid black;
+            border-radius: 50%;
+            background: white;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.4);
+            margin-bottom: 15px;
+        }
+
+        .hand {
+            position: absolute;
+            bottom: 50%;
+            left: 50%;
+            transform-origin: bottom center;
+            transform: rotate(0deg);
+        }
+
+        .seconds {
+            width: 2px;
+            height: 130px;
+            background: red;
+        }
+
+        .minutes {
+            width: 4px;
+            height: 100px;
+            background: black;
+        }
+
+        .center {
+            position: absolute;
+            width: 14px;
+            height: 14px;
+            background: black;
+            border-radius: 50%;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        #digitalDisplay {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .controls {
+            margin-bottom: 15px;
+        }
+
+        button {
+            padding: 10px 15px;
+            margin: 0 5px;
+            font-size: 16px;
+            border: none;
+            background: black;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #333;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            text-align: left;
+        }
+
+        ul li {
+            background: white;
+            padding: 5px 10px;
+            margin: 4px 0;
+            border-radius: 5px;
+            font-size: 14px;
+        }
